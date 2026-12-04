@@ -1,0 +1,1447 @@
+/* ========================================= */
+/* CSS VARIABLES */
+/* ========================================= */
+:root {
+    --inferno-nero: #000000;
+    --inferno-rosso: #ff0000;
+    --inferno-arancio: #ff4500;
+    --inferno-giallo: #ffd700;
+    --inferno-bianco: #ffffff;
+    --bg-gradient-start: #0c0c0c;
+    --bg-gradient-end: #1a1a1a;
+}
+
+/* ========================================= */
+/* RESET & BASE */
+/* ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, var(--bg-gradient-start) 0%, var(--bg-gradient-end) 100%);
+    background-color: var(--inferno-nero);
+    color: var(--inferno-bianco);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ========================================= */
+/* HERO SECTION */
+/* ========================================= */
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(135deg,#0c0c0c 0%,#2a0a0a 100%);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, rgba(0,0,0,0.8) 0%, rgba(139,0,0,0.4) 100%);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* ========================================= */
+/* TITOLO SU 3 RIGHE - SPAZI MOLTO AMPI */
+/* ========================================= */
+.title-container {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.main-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8em; /* SPAZIO MOLTO AMPIO */
+    font-size: 6rem;
+    color: #040404;
+    text-shadow: 3px 3px 0px var(--inferno-giallo);
+    margin-bottom: 1.5rem;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    line-height: 1.1;
+    text-align: center;
+}
+
+.title-line {
+    display: block;
+    line-height: 1;
+    min-height: 1.2em; /* ALTEZZA MINIMA GARANTITA */
+}
+
+.title-emoji {
+    display: inline-block;
+    margin: 0 0.3em;
+    vertical-align: middle;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #0a0a0a;
+    margin-bottom: 1rem;
+    text-shadow: 3px 3px 0px var(--inferno-giallo);
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 2px;
+    line-height: 1.3;
+}
+
+.edition-badge {
+    display: block;
+    background: linear-gradient(45deg, #ff0000, #8b0000);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin: 1.5rem auto;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: 2px solid var(--inferno-giallo);
+    width: fit-content;
+    line-height: 1.3;
+}
+
+.date-badge {
+    display: block;
+    background: linear-gradient(45deg, #450000, #8b0000);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 1rem;
+    margin: 1rem auto 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 2px solid var(--inferno-giallo);
+    width: fit-content;
+    line-height: 1.3;
+}
+
+.stats-flash {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 3rem; /* PIÙ SPAZIO SOPRA */
+    flex-wrap: wrap;
+}
+
+.stat-item {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px 25px;
+    border-radius: 15px;
+    font-weight: bold;
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    backdrop-filter: blur(10px);
+    line-height: 1.3;
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 1px;
+    color: var(--inferno-giallo);
+    font-size: 1.1em;
+    animation: bounce 2s infinite;
+}
+
+/* ========================================= */
+/* MOBILE - SPAZI MOLTO AMPI */
+/* ========================================= */
+@media (max-width: 768px) {
+    .hero-content {
+        padding: 1rem;
+    }
+    
+    .title-container {
+        margin-bottom: 1.5rem;
+    }
+    
+    .main-title {
+        font-size: 3rem;
+        gap: 0.6em; /* SPAZIO ENORME TRA LE RIGHE */
+        margin-bottom: 2rem;
+    }
+    
+    .title-line {
+        min-height: 1.5em; /* ANCORA PIÙ ALTO */
+    }
+    
+    .subtitle {
+        font-size: 1.4rem;
+        margin-bottom: 1.5rem;
+        line-height: 1.4;
+    }
+    
+    .edition-badge {
+        font-size: 1rem;
+        padding: 12px 25px;
+        margin: 1.5rem auto;
+        line-height: 1.4;
+    }
+    
+    .date-badge {
+        font-size: 0.9rem;
+        padding: 10px 20px;
+        margin: 1rem auto 0;
+        line-height: 1.4;
+    }
+    
+    .stats-flash {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 2rem;
+    }
+    
+    .stat-item {
+        padding: 12px 20px;
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-title {
+        font-size: 2.8rem;
+        gap: 0.8em; /* SPAZIO MASSIMO */
+        margin-bottom: 2.5rem;
+    }
+    
+    .title-line {
+        min-height: 1.8em;
+    }
+    
+    .subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .edition-badge {
+        font-size: 0.9rem;
+        padding: 10px 20px;
+    }
+    
+    .hero-section {
+        height: auto;
+        min-height: 100vh;
+        padding: 2rem 0;
+    }
+}
+
+/*-----------------------------------------------------------------------------------*/
+.subtitle {
+    font-size: 1.8rem;
+    color: #0a0a0a;
+    margin-bottom: 10px;
+    text-shadow: 3px 3px 0px var(--inferno-giallo);
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.edition-badge {
+    display: block;
+    background: linear-gradient(45deg, #ff0000, #8b0000);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin: 20px auto;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: 2px solid var(--inferno-giallo);
+    width: fit-content;
+}
+
+.date-badge {
+    display: block;
+    background: linear-gradient(45deg, #450000, #8b0000);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 1rem;
+    margin: 15px auto 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 2px solid var(--inferno-giallo);
+    width: fit-content;
+}
+
+/* ========================================= */
+/* STATS & INDICATORS */
+/* ========================================= */
+.stats-flash {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.stat-item {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px 25px;
+    border-radius: 15px;
+    font-weight: bold;
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 1px;
+    color: var(--inferno-giallo);
+    font-size: 1.1em;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+    40% {transform: translateY(-10px);}
+    60% {transform: translateY(-5px);}
+}
+
+/* ========================================= */
+/* SPECIAL HEADERS */
+/* ========================================= */
+.header-inferno {
+    background: linear-gradient(135deg, var(--inferno-nero) 0%, var(--inferno-rosso) 100%);
+    border-bottom: 3px solid var(--inferno-arancio);
+}
+
+.finale-header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+.adrenaline-header {
+    background: linear-gradient(135deg, #ff6b6b, var(--inferno-rosso));
+}
+
+.transfer-header {
+    background: linear-gradient(135deg, #4ecdc4, #44a08d);
+}
+
+.king-header {
+    background: linear-gradient(135deg, #8b0000, #450000);
+}
+
+.return-header {
+    background: linear-gradient(135deg, #4ecdc4, #44a08d);
+}
+
+/* ========================================= */
+/* HIGHLIGHT BOXES */
+/* ========================================= */
+.highlight-box {
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.cross-border {
+    background: linear-gradient(135deg, #1e3c72, #2a5298, #8b0000);
+    border: 2px solid gold;
+}
+
+.farewell {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.heroes-return {
+    background: linear-gradient(135deg, #4ecdc4, #44a08d, #1e3c72);
+}
+
+.gnorante {
+    background: linear-gradient(135deg, #8b0000, #450000);
+    border: 2px solid var(--inferno-giallo);
+}
+
+.achievement {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    border: 2px solid #4ecdc4;
+}
+
+/* ========================================= */
+/* FINAL STATS */
+/* ========================================= */
+.final-stats-inline {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.final-stat-item {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.final-number {
+    font-size: 2.5em;
+    font-weight: 900;
+    background: linear-gradient(45deg, var(--inferno-rosso), var(--inferno-giallo));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-background-clip: text;
+    -moz-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 5px;
+}
+
+.final-label {
+    color: #ccc;
+    font-size: 0.9em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ========================================= */
+/* QUOTES */
+/* ========================================= */
+.epic-quote {
+    background: linear-gradient(135deg, #8b0000, #450000);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    margin: 50px 0;
+    border: 2px solid var(--inferno-giallo);
+    position: relative;
+}
+
+.epic-quote::before {
+    content: '"';
+    font-size: 6em;
+    color: rgba(255, 215, 0, 0.2);
+    position: absolute;
+    top: -20px;
+    left: 20px;
+}
+
+.quote-text {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.quote-author {
+    font-size: 1.2em;
+    color: var(--inferno-giallo);
+    font-weight: 300;
+}
+
+.break-mobile {
+    display: inline;
+}
+
+/* ========================================= */
+/* SHOCK STATS */
+/* ========================================= */
+.shock-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 50px 0;
+}
+
+.shock-card {
+    background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #333;
+    transition: transform 0.3s ease;
+}
+
+.shock-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--inferno-rosso);
+}
+
+.shock-number {
+    font-size: 3em;
+    font-weight: 900;
+    background: linear-gradient(45deg, var(--inferno-rosso), var(--inferno-giallo));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-background-clip: text;
+    -moz-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+}
+
+.shock-label {
+    font-size: 0.9em;
+    color: #ccc;
+}
+
+.shock-label em {
+    color: #ff6b6b;
+    font-style: normal;
+}
+
+/* ========================================= */
+/* DAY CARDS */
+/* ========================================= */
+.epic-day {
+    background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+    margin: 40px 0;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #333;
+    box-shadow: 0 10px 30px rgba(255, 0, 0, 0.1);
+}
+
+.day-header {
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+}
+
+.day-badge {
+    background: rgba(0, 0, 0, 0.3);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 1.2em;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.day-title {
+    font-size: 1.6em;
+    font-weight: bold;
+    flex: 1;
+}
+
+.day-distance {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.day-content {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+.epic-intro {
+    font-size: 1.2em;
+    margin-bottom: 25px;
+    color: var(--inferno-giallo);
+    line-height: 1.6;
+}
+
+/* ========================================= */
+/* PASSO CARDS */
+/* ========================================= */
+.passo-card.epic {
+    background: linear-gradient(135deg, #2a2a2a, #3a3a3a);
+    padding: 20px;
+    border-radius: 12px;
+    margin: 15px 0;
+    border-left: 5px solid var(--inferno-rosso);
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    transition: all 0.3s ease;
+}
+
+.passo-card.epic:hover {
+    transform: translateX(10px);
+    border-left-color: var(--inferno-giallo);
+}
+
+.passo-icon {
+    font-size: 2em;
+    margin-top: 5px;
+}
+
+.passo-content h3 {
+    color: var(--inferno-giallo);
+    margin-bottom: 10px;
+    font-size: 1.3em;
+}
+
+.difficulty {
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 20px;
+    color: white;
+    font-size: 0.85em;
+    margin: 10px 0;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.easy { background: #4ecdc4; }
+.medium { background: #feca57; color: #000; }
+.hard { background: #ff6b6b; }
+.expert { background: #c44569; }
+
+/* ========================================= */
+/* DAY INFO */
+/* ========================================= */
+.day-info {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #333;
+}
+
+.day-info h4 {
+    color: var(--inferno-giallo);
+    margin-bottom: 20px;
+    font-size: 1.2em;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    margin: 12px 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #333;
+}
+
+.info-label {
+    color: #ccc;
+    flex: 1;
+}
+
+.info-value {
+    color: var(--inferno-giallo);
+    font-weight: bold;
+    flex: 1;
+    text-align: right;
+}
+
+/* ========================================= */
+/* FINAL EPIC SECTION */
+/* ========================================= */
+.final-epic {
+    margin: 80px 0;
+    text-align: center;
+}
+
+.gnorante-manifesto {
+    background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+    padding: 40px;
+    border-radius: 20px;
+    margin-bottom: 50px;
+    border: 2px solid var(--inferno-rosso);
+}
+
+.gnorante-manifesto h2 {
+    color: var(--inferno-giallo);
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.manifesto-points {
+    display: grid;
+    gap: 20px;
+}
+
+.manifesto-item {
+    background: rgba(255, 0, 0, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 1.1em;
+    border: 1px solid rgba(255, 0, 0, 0.3);
+}
+
+.closing-quote {
+    background: linear-gradient(135deg, #8b0000, #450000);
+    padding: 50px;
+    border-radius: 20px;
+    border: 2px solid var(--inferno-giallo);
+}
+
+.closing-text {
+    font-size: 1.4em;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+.signature {
+    font-size: 1.3em;
+    color: var(--inferno-giallo);
+    font-weight: bold;
+}
+
+/* ========================================= */
+/* MAPS */
+/* ========================================= */
+#routeMapG1, 
+#routeMapG2, 
+#routeMapG3, 
+#routeMapG4, 
+#routeMapG5 {
+    height: 400px;
+    width: 100%;
+}
+
+.map-container {
+    height: auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(255, 0, 0, 0.2);
+    margin-bottom: 1.5rem;
+    border: 2px solid #333;
+}
+
+.mappa-immagine {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.map-controls {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.map-btn {
+    padding: 8px 16px;
+    background: linear-gradient(135deg, #8b0000, #450000);
+    color: #ffffff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    border: 1px solid var(--inferno-giallo);
+    font-weight: bold;
+}
+
+.map-btn:hover {
+    background: linear-gradient(135deg, var(--inferno-rosso), #8b0000);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 0, 0, 0.3);
+}
+
+.tappa-links {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 2px solid #333;
+}
+
+.nav-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+}
+
+.map-link {
+    display: block;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #2a2a2a, #3a3a3a);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    text-align: center;
+    font-weight: 500;
+}
+
+.map-link:hover {
+    background: linear-gradient(135deg, #8b0000, #450000);
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 0, 0, 0.3);
+}
+
+.maps-link {
+    border-color: #4285f4;
+}
+
+.waze-link {
+    border-color: #33ccff;
+}
+
+.waze-explanation {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.waze-tip {
+    font-size: 0.8rem;
+    color: var(--inferno-giallo);
+    text-align: center;
+    font-style: italic;
+}
+
+.gpx-info {
+    background: linear-gradient(135deg, #2a2a2a, #3a3a3a);
+    padding: 15px;
+    border-radius: 8px;
+    margin: 1rem 0;
+    border-left: 4px solid var(--inferno-giallo);
+}
+
+.gpx-info p {
+    margin: 5px 0;
+    color: #ccc;
+    font-size: 0.9rem;
+}
+
+.gpx-info strong {
+    color: var(--inferno-giallo);
+}
+
+.gpx-info a {
+    color: var(--inferno-giallo);
+    text-decoration: none;
+}
+
+.gpx-info a:hover {
+    text-decoration: underline;
+}
+
+/* ========================================= */
+/* EXPANDABLE IMAGES */
+/* ========================================= */
+.expandable-image {
+    transition: all 0.3s ease;
+    cursor: zoom-in;
+}
+
+.expandable-image:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 30px rgba(255, 215, 0, 0.3);
+}
+
+.image-caption {
+    text-align: center;
+    margin-top: 0.5rem;
+    color: var(--inferno-giallo);
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+#imageModal button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(255, 215, 0, 0.8);
+}
+
+#imageModal button:active {
+    transform: scale(0.95);
+}
+
+/* ========================================= */
+/* RESPONSIVE - TABLET */
+/* ========================================= */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .hero-section {
+        height: 80vh;
+        padding: 1rem;
+    }
+    
+    .main-title {
+        font-size: 3rem;
+        gap: 0.1em;
+    }
+    
+    .title-emoji {
+        margin: 0 0.2em;
+    }
+    
+    .subtitle {
+        font-size: 1.3rem;
+        line-height: 1.3;
+    }
+    
+    .edition-badge {
+        font-size: 0.9rem;
+        padding: 10px 20px;
+        line-height: 1.3;
+    }
+    
+    .stats-flash {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 2rem;
+    }
+    
+    .stat-item {
+        padding: 12px 20px;
+        font-size: 0.9rem;
+    }
+    
+    .day-content {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 1.5rem;
+    }
+    
+    .day-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+        padding: 1.5rem;
+    }
+    
+    .day-title {
+        font-size: 1.3rem;
+        line-height: 1.3;
+    }
+    
+    .shock-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        margin: 2rem 0;
+    }
+    
+    .shock-card {
+        padding: 20px 15px;
+    }
+    
+    .shock-number {
+        font-size: 2.2rem;
+    }
+    
+    .final-stats-inline {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    
+    .final-number {
+        font-size: 2rem;
+    }
+    
+    .final-label {
+        font-size: 0.8rem;
+    }
+    
+    .quote-text {
+        font-size: 1.3rem;
+        line-height: 1.5;
+        padding: 1.5rem;
+    }
+    
+    .quote-text h2 {
+        font-size: 1.5rem;
+        line-height: 1.3;
+        margin-bottom: 1rem;
+    }
+    
+    .break-mobile {
+        display: block;
+        line-height: 1.2;
+    }
+    
+    .passo-card.epic {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    
+    .passo-icon {
+        font-size: 1.8rem;
+    }
+    
+    .nav-options {
+        grid-template-columns: 1fr;
+    }
+    
+    .map-controls {
+        flex-direction: column;
+    }
+    
+    .map-btn {
+        width: 100%;
+        text-align: center;
+    }
+    
+    #imageModal img {
+        max-width: 98%;
+        max-height: 75%;
+    }
+    
+    .zoom-controls {
+        bottom: 20px;
+        gap: 10px;
+    }
+    
+    #imageModal button {
+        width: 45px;
+        height: 45px;
+        font-size: 1.3rem;
+    }
+    
+    #modalCaption {
+        font-size: 1.1rem;
+        margin-top: 1rem;
+        padding: 8px 16px;
+    }
+}
+
+/* ========================================= */
+/* RESPONSIVE - MOBILE */
+/* ========================================= */
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .hero-section {
+        height: 70vh;
+    }
+    
+    .main-title {
+        font-size: 2.5rem;
+    }
+    
+    .subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .edition-badge {
+        font-size: 0.8rem;
+        padding: 8px 16px;
+    }
+    
+    .shock-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .shock-card {
+        padding: 15px 10px;
+    }
+    
+    .shock-number {
+        font-size: 1.8rem;
+    }
+    
+    .final-stats-inline {
+        grid-template-columns: 1fr;
+    }
+    
+    .day-header {
+        padding: 1rem;
+    }
+    
+    .day-badge {
+        padding: 8px 16px;
+        font-size: 1rem;
+    }
+    
+    .day-title {
+        font-size: 1.1rem;
+    }
+    
+    .day-distance {
+        padding: 8px 16px;
+        font-size: 0.9rem;
+    }
+    
+    .epic-intro {
+        font-size: 1.1rem;
+    }
+    
+    .passo-content h3 {
+        font-size: 1.1rem;
+    }
+    
+    .quote-text {
+        font-size: 1.1rem;
+        padding: 1rem;
+    }
+    
+    .quote-text h2 {
+        font-size: 1.3rem;
+    }
+    
+    .gpx-info {
+        padding: 10px;
+    }
+    
+    .gpx-info p {
+        font-size: 0.8rem;
+    }
+    
+    .map-link {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+}
+
+/* ========================================= */
+/* STILI PER STAMPA PDF - CON GRAFICA */
+/* ========================================= */
+@media print {
+    /* RESET MANTENENDO GRAFICA */
+    * {
+        box-shadow: none !important;
+        text-shadow: none !important;
+        -webkit-print-color-adjust: exact !important;
+        color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+    
+    body {
+        background: white !important;
+        font-size: 12pt;
+        line-height: 1.4;
+        font-family: "Arial", sans-serif;
+        margin: 0 !important;
+        padding: 0 !important;
+        -webkit-print-color-adjust: exact !important;
+        color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+    
+    .container {
+        max-width: 100% !important;
+        margin: 0 auto !important;
+        padding: 1.5cm !important;
+    }
+    
+    /* NASCONDI SOLO ELEMENTI INTERATTIVI */
+    .scroll-indicator,
+    .map-controls,
+    .map-btn,
+    .hero-overlay,
+    .menu-hamburger,
+    .btn-inferno,
+    .waze-explanation {
+        display: none !important;
+    }
+    
+    /* MOSTRA IMMAGINI E GRAFICA */
+    .mappa-immagine,
+    .expandable-image,
+    .map-container,
+    .tappa-links,
+    .nav-options {
+        display: block !important;
+        visibility: visible !important;
+    }
+    
+    /* HERO SECTION CON SFONDO */
+    .hero-section {
+        height: auto !important;
+        min-height: 25cm;
+        page-break-after: always;
+        break-after: page;
+        background: linear-gradient(135deg,#0c0c0c 0%,#2a0a0a 100%) !important;
+        display: flex !important;
+        flex-direction: column;
+        justify-content: center;
+        padding: 2cm !important;
+        margin: 0 !important;
+        position: relative;
+    }
+    
+    /* OVERLAY LEGGERO PER LEGGIBILITÀ */
+    .hero-section::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.3);
+        z-index: 1;
+    }
+    
+    .hero-content {
+        position: relative;
+        z-index: 2;
+        padding: 0 !important;
+    }
+    
+    /* TITOLI CON COLORI */
+    .main-title {
+        color: #040404 !important;
+        text-shadow: 3px 3px 0px #ffd700 !important;
+        font-size: 32pt !important;
+        margin-bottom: 1cm !important;
+        gap: 0.3cm !important;
+    }
+    
+    .title-line {
+        color: #040404 !important;
+        font-weight: bold !important;
+    }
+    
+    .subtitle {
+        color: #0a0a0a !important;
+        text-shadow: 2px 2px 0px #ffd700 !important;
+        font-size: 14pt !important;
+        margin-bottom: 0.5cm !important;
+        font-weight: bold !important;
+    }
+    
+    .edition-badge {
+        background: linear-gradient(45deg, #ff0000, #8b0000) !important;
+        color: white !important;
+        border: 2px solid #ffd700 !important;
+        margin: 0.3cm auto !important;
+        font-weight: bold !important;
+    }
+    
+    .date-badge {
+        background: linear-gradient(45deg, #450000, #8b0000) !important;
+        color: white !important;
+        border: 2px solid #ffd700 !important;
+        margin: 0.3cm auto !important;
+    }
+    
+    /* STATS */
+    .stats-flash {
+        margin-top: 1cm !important;
+        gap: 0.3cm !important;
+    }
+    
+    .stat-item {
+        background: rgba(255, 255, 255, 0.9) !important;
+        color: #333 !important;
+        border: 1px solid #ffd700 !important;
+        font-weight: bold !important;
+    }
+    
+    /* MAPPE E IMMAGINI */
+    .map-container {
+        margin: 1cm 0 !important;
+        border: 2px solid #333 !important;
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+    
+    .mappa-immagine {
+        width: 100% !important;
+        height: auto !important;
+        display: block !important;
+    }
+    
+    .tappa-links {
+        background: #f8f8f8 !important;
+        border: 1px solid #ddd !important;
+        padding: 0.5cm !important;
+        margin: 0.5cm 0 !important;
+    }
+    
+    .nav-options {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 0.3cm !important;
+    }
+    
+    .map-link {
+        background: #e9ecef !important;
+        border: 1px solid #ccc !important;
+        color: #333 !important;
+        padding: 0.3cm !important;
+        text-align: center !important;
+        text-decoration: none !important;
+    }
+    
+    .maps-link {
+        border-color: #4285f4 !important;
+    }
+    
+    .waze-link {
+        border-color: #33ccff !important;
+    }
+    
+    /* GPX INFO */
+    .gpx-info {
+        background: #f8f8f8 !important;
+        border-left: 4px solid #ffd700 !important;
+        padding: 0.5cm !important;
+        margin: 0.5cm 0 !important;
+    }
+    
+    /* SEZIONI PRINCIPALI */
+    .epic-quote {
+        page-break-before: always;
+        break-before: page;
+        background: linear-gradient(135deg, #8b0000, #450000) !important;
+        margin: 0 !important;
+        padding: 2cm !important;
+        min-height: 25cm;
+        border: 2px solid #ffd700 !important;
+        color: white !important;
+    }
+    
+    .shock-stats {
+        page-break-before: always;
+        break-before: page;
+        margin: 0 !important;
+        padding: 2cm !important;
+        min-height: 25cm;
+    }
+    
+    .shock-card {
+        background: linear-gradient(135deg, #1a1a1a, #2a2a2a) !important;
+        border: 1px solid #333 !important;
+        color: white !important;
+    }
+    
+    /* OGNI GIORNO IN PAGINA SEPARATA */
+    .epic-day {
+        page-break-before: always;
+        break-before: page;
+        margin: 0 !important;
+        padding: 2cm !important;
+        min-height: 25cm;
+        background: linear-gradient(135deg, #1a1a1a, #2d2d2d) !important;
+        border: 1px solid #333 !important;
+        color: white !important;
+    }
+    
+    .day-header {
+        background: rgba(0, 0, 0, 0.3) !important;
+        border-bottom: 2px solid #ffd700 !important;
+        margin-bottom: 0.5cm !important;
+    }
+    
+    .day-badge {
+        background: rgba(0, 0, 0, 0.5) !important;
+        color: white !important;
+        border: 2px solid rgba(255, 255, 255, 0.5) !important;
+    }
+    
+    /* CONTENUTO GIORNI */
+    .epic-intro {
+        color: #ffd700 !important;
+        font-weight: bold !important;
+        border-left: 3px solid #ffd700 !important;
+        padding-left: 0.5cm !important;
+    }
+    
+    /* PASSO CARDS */
+    .passo-card.epic {
+        background: linear-gradient(135deg, #2a2a2a, #3a3a3a) !important;
+        border-left: 5px solid #ff0000 !important;
+        margin: 0.3cm 0 !important;
+        page-break-inside: avoid;
+        break-inside: avoid;
+        color: white !important;
+    }
+    
+    .passo-content h3 {
+        color: #ffd700 !important;
+        border-bottom: 1px solid #ffd700 !important;
+    }
+    
+    /* DIFFICOLTÀ CON COLORI VIVI */
+    .difficulty {
+        font-weight: bold !important;
+    }
+    
+    .easy { background: #4ecdc4 !important; color: white !important; }
+    .medium { background: #feca57 !important; color: #000 !important; }
+    .hard { background: #ff6b6b !important; color: white !important; }
+    .expert { background: #c44569 !important; color: white !important; }
+    
+    /* HIGHLIGHT BOXES */
+    .highlight-box {
+        background: linear-gradient(135deg, #8b0000, #450000) !important;
+        border: 2px solid #ffd700 !important;
+        color: white !important;
+    }
+    
+    .achievement {
+        background: linear-gradient(135deg, #1e3c72, #2a5298) !important;
+        border: 2px solid #4ecdc4 !important;
+    }
+    
+    /* NUMERI CON GRADIENTI */
+    .final-number,
+    .shock-number {
+        background: linear-gradient(45deg, #ff0000, #ffd93d) !important;
+        -webkit-background-clip: text !important;
+        -webkit-text-fill-color: transparent !important;
+        background-clip: text !important;
+        font-weight: 900 !important;
+    }
+    
+    /* FINAL EPIC */
+    .final-epic {
+        page-break-before: always;
+        break-before: page;
+        margin: 0 !important;
+        padding: 2cm !important;
+        min-height: 25cm;
+        color: white !important;
+    }
+    
+    .gnorante-manifesto {
+        background: linear-gradient(135deg, #1a1a1a, #2a2a2a) !important;
+        border: 2px solid #ff0000 !important;
+        color: white !important;
+    }
+    
+    .closing-quote {
+        background: linear-gradient(135deg, #8b0000, #450000) !important;
+        border: 2px solid #ffd700 !important;
+        color: white !important;
+    }
+    
+    /* MARGINI PAGINA */
+    @page {
+        margin: 1.5cm;
+        size: A4;
+    }
+    
+    /* FORZA STAMPA TUTTA LA GRAFICA */
+    .hero-section,
+    .epic-quote,
+    .epic-day,
+    .shock-card,
+    .highlight-box,
+    .final-epic,
+    .map-container,
+    .mappa-immagine {
+        -webkit-print-color-adjust: exact !important;
+        color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+}
