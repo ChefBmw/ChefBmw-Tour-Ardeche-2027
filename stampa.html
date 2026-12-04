@@ -1,78 +1,87 @@
 <!DOCTYPE html>
-<html lang="it">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tour Ardèche 2027 - Stampa</title>
-<style>
-@page{size:A4;margin:14mm}
+<html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Tour Ardèche 2027 - Stampa PDF</title><style>
+@page{size:A4;margin:12mm}
 *{box-sizing:border-box}
-body{font-family:Arial,sans-serif;margin:0;color:#111;background:#fff}
+body{font-family:Arial,sans-serif;margin:0;color:#111;background:#ddd}
 .bar{background:#3a0ca3;color:#fff;padding:14px;text-align:center}
 .bar button{background:#ffd700;border:0;padding:10px 22px;font-weight:bold;font-size:16px;border-radius:6px;cursor:pointer;margin-left:12px}
 .bar a{color:#ffd700;margin-left:16px}
-.page{max-width:190mm;margin:20px auto;padding:0 10px;page-break-after:always}
-.page:last-child{page-break-after:auto}
-.cover{text-align:center;padding-top:30mm}
-.cover img{width:70mm;height:auto}
-.cover h1{font-size:40px;margin:16px 0 4px;color:#3a0ca3}
-.cover .s{font-size:18px;color:#444;margin:4px 0}
-h2{margin:0 0 4px;font-size:28px}
-.sub{font-size:15px;color:#444;margin-bottom:14px}
-.map{display:block;width:100%;border:2px solid #999;border-radius:6px}
-.via{margin-top:14px;font-size:14px;line-height:1.5}
-.f{margin-top:18px;font-size:11px;color:#777}
-@media print{.bar{display:none}.page{margin:0 auto;padding:0}}
-</style>
-</head>
-<body>
+.page{width:186mm;height:273mm;margin:14px auto;background:#fff;padding:8mm;overflow:hidden;position:relative;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto}
+.cover{background:linear-gradient(rgba(0,0,0,.2),rgba(0,0,0,.55)),url("assets/images/ardeche-hero.jpg") center/cover;color:#fff;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.cover img{width:60mm;margin-bottom:10mm}
+.cover h1{font-size:64px;line-height:1.05;margin:0;letter-spacing:2px;text-shadow:2px 2px 6px #000}
+.cover .y{font-size:40px;margin:8mm 0 10mm;font-weight:bold}
+.cover .t{font-size:14px;font-style:italic;max-width:140mm}
+.cover .d{margin-top:10mm;font-size:16px}
+.titolo{text-align:center;margin:4mm 0}
+.titolo h1{font-size:44px;margin:0;color:#3a0ca3;line-height:1.1}
+.cards{display:flex;gap:4mm;margin:8mm 0}
+.card{flex:1;color:#fff;text-align:center;padding:5mm 2mm;border-radius:6px}
+.card b{display:block;font-size:24px}.card span{font-size:11px}
+.q{border:2px solid #3a0ca3;border-radius:10px;padding:8mm;text-align:center;margin-top:6mm}
+.q p{font-size:17px;font-weight:bold;margin:8px 0;line-height:1.3}
+.q .m{color:#c1121f;font-size:19px}
+.avv{margin-top:8mm;border:2px solid #ffd700;background:#fff9d6;border-radius:8px;padding:5mm;font-size:13px;line-height:1.5}
+.avv b{display:block;margin-bottom:2mm}
+.logo{display:block;margin:8mm auto 0;width:45mm}
+.dh{border:2px solid #333;border-radius:6px;padding:5mm 6mm;background:#eee}
+.dh h2{margin:0;font-size:24px}.dh div{margin-top:2mm;font-size:14px;font-weight:bold}
+.cols{display:flex;gap:6mm;margin-top:6mm}
+.cl{flex:1.6}.cr{flex:1}
+h3{font-size:14px;margin:0 0 2mm;color:#3a0ca3;border-bottom:2px solid #3a0ca3;padding-bottom:1mm}
+.cl p{font-size:13px;line-height:1.5;margin:0 0 5mm}
+.perc{margin:0 0 5mm;padding:0;list-style:none}
+.perc li{font-size:13px;padding:1.6mm 3mm;border-left:4px solid var(--c);margin-bottom:1.5mm;background:#faf7ff}
+.info{border:1px solid #333;border-radius:6px;padding:4mm}
+.info h3{border:0;text-align:center;color:#111}
+.info div{display:flex;justify-content:space-between;font-size:12px;border-bottom:1px solid #ddd;padding:2mm 0}
+.info div:last-child{border:0}
+.map h3{margin-top:6mm}
+.map img{width:100%;display:block;border:2px solid var(--c);border-radius:6px}
+.fin{text-align:center}
+.fin .cards{margin-top:6mm}
+.fin .q{border-color:#333}
+.fin .big{font-size:24px;font-weight:bold;margin-top:8mm}
+.fin .tag{font-size:16px;font-weight:bold;margin-top:4mm}
+.fin .motto{color:#c1121f;font-style:italic;font-size:13px;margin-top:8mm;line-height:1.5}
+.fin .cp{font-size:11px;color:#c1121f;margin-top:6mm}
+.pn{position:absolute;right:8mm;bottom:4mm;font-size:10px;color:#777}
+@media print{body{background:#fff}.bar{display:none}.page{margin:0 auto;box-shadow:none}}
+</style></head><body>
 <div class="bar">Anteprima di stampa<button onclick="window.print()">Stampa PDF</button><a href="tour.html">← Torna al tour</a></div>
-<div class="page cover">
-<img src="assets/images/logo.jpg" alt="Team Glignoranti - Since 2007">
-<h1>TOUR ARDÈCHE 2027</h1>
-<div class="s">#GLIGNORANTILADOMENICA</div>
-<div class="s">Dal 02/06/2027 al 05/06/2027</div>
-<div class="s">4 giorni · circa 1.090 km</div>
-<div class="s">Torino – Gap – Aubenas – Gap – Torino</div>
-</div>
-<div class="page">
-<h2 style="color:#1e6091">GG1 TORINO → GAP</h2>
-<div class="sub">229 km · 02/06/2027</div>
-<img class="map" style="border-color:#1e6091" src="assets/images/01_giorno.jpg" alt="Mappa GG1 TORINO → GAP">
-<div class="via"><b>Percorso:</b> Torino → Susa → Monginevro → Briançon → Mont-Dauphin → Embrun → lago di Serre-Ponçon → Gap</div>
-<div class="via"><b>Alloggio:</b> da definire</div>
-<div class="f">Tour Ardèche 2027 · Gli Gnoranti la Domenica</div>
-</div>
-<div class="page">
-<h2 style="color:#d1495b">GG2 GAP → AUBENAS</h2>
-<div class="sub">308 km · 03/06/2027</div>
-<img class="map" style="border-color:#d1495b" src="assets/images/02_giorno.jpg" alt="Mappa GG2 GAP → AUBENAS">
-<div class="via"><b>Percorso:</b> Gap → Sisteron → Manosque → Vaison-la-Romaine → Pierrelatte → Aubenas</div>
-<div class="via"><b>Alloggio:</b> da definire</div>
-<div class="f">Tour Ardèche 2027 · Gli Gnoranti la Domenica</div>
-</div>
-<div class="page">
-<h2 style="color:#2a9d8f">GG3 AUBENAS → GAP</h2>
-<div class="sub">288 km · 04/06/2027</div>
-<img class="map" style="border-color:#2a9d8f" src="assets/images/03_giorno.jpg" alt="Mappa GG3 AUBENAS → GAP">
-<div class="via"><b>Percorso:</b> Aubenas → Lac d'Issarlès → Privas → Montélimar → Nyons → Saint-Ferréol-Trente-Pas → Gap</div>
-<div class="via"><b>Alloggio:</b> da definire</div>
-<div class="f">Tour Ardèche 2027 · Gli Gnoranti la Domenica</div>
-</div>
-<div class="page">
-<h2 style="color:#6a4c93">GG4 GAP → TORINO</h2>
-<div class="sub">266 km · 05/06/2027</div>
-<img class="map" style="border-color:#6a4c93" src="assets/images/04_giorno.jpg" alt="Mappa GG4 GAP → TORINO">
-<div class="via"><b>Percorso:</b> Gap → lago di Serre-Ponçon → Le Lauzet-Ubaye → Faucon-de-Barcelonnette → Saint-Paul-sur-Ubaye → Vars → Arvieux → Briançon → Monginevro → Susa → Torino</div>
-<div class="via"><b>Alloggio:</b> da definire</div>
-<div class="f">Tour Ardèche 2027 · Gli Gnoranti la Domenica</div>
-</div>
-<div class="page">
-<h2 style="color:#3a0ca3">GIRO COMPLETO</h2>
-<div class="sub">4 giorni · circa 1.090 km · 02/06/2027 – 05/06/2027</div>
-<img class="map" style="border-color:#3a0ca3" src="assets/images/TOUR_COMPLETO.jpg" alt="Mappa del giro completo">
-<div class="via"><b>Giri:</b> Torino → Gap → Aubenas → Gap → Torino</div>
-<div class="f">Tour Ardèche 2027 · Gli Gnoranti la Domenica</div>
-</div>
-</body>
-</html>
+<div class="page cover"><img src="assets/images/logo.jpg" alt="Team Glignoranti"><h1>TOUR<br>ARDÈCHE</h1><div class="y">2027</div>
+<div class="t">"La folle organizzata che ti fa ridere, piangere e scoprire la vita in curva"</div>
+<div class="d">Dal 02/06/2027 al 05/06/2027 · I tuoi fratelli Gnoranti</div></div>
+<div class="page"><div class="titolo"><h1>TOUR ARDÈCHE<br>2027</h1></div>
+<div class="cards"><div class="card" style="background:#c1121f"><b>1.090 KM</b><span>di adrenalina pura</span></div>
+<div class="card" style="background:#1e6091"><b>2.112 m</b><span>altitudine massima</span></div>
+<div class="card" style="background:#6a4c93"><b>2 PAESI</b><span>Italia e Francia</span></div>
+<div class="card" style="background:#e07a00"><b>11.000 m</b><span>dislivello circa</span></div></div>
+<div class="q"><p>"LA DOMENICA MOLTI VANNO IN CHIESA,<br>NOI ANDIAMO A FARE PIEGHE."</p><p>"IL NOSTRO ROSARIO E' IL NASTRO D'ASFALTO."</p>
+<p class="m">MA RICORDATI SEMPRE :<br>Se sei incerto tieni aperto…non frenare…spalanca e vai….</p></div>
+<div class="avv"><b>⚠️ AVVISO AI NAVIGANTI</b>Questo Tour è adatto soprattutto agli anziani: curve dolci, soste frequenti e pause pipì garantite. Per i giovani è sconsigliato: rischiano di arrivare prima e di dover aspettare. Chi ha più di 60 anni ha diritto al tavolo più vicino al bagno.</div>
+<img class="logo" src="assets/images/logo.jpg" alt="Team Glignoranti"><div class="pn">2/7</div></div>
+<div class="page" style="--c:#1e6091"><div class="dh" style="border-color:#1e6091"><h2>GIORNO 1 - Torino→Gap</h2><div>Il risveglio dell'anima | 229 km</div></div>
+<div class="cols"><div class="cl"><h3>DESCRIZIONE</h3><p>Si parte con la schiena ancora buona. Torino–Gap, 229 km: la tappa di riscaldamento. Si parte in ottima forma, si arriva con la schiena che vuole parlare con un avvocato.</p><h3>PERCORSO</h3><ul class="perc"><li>Partenza da Torino</li><li>Susa</li><li>Monginevro</li><li>Briançon</li><li>Mont-Dauphin</li><li>Embrun</li><li>Lago di Serre-Ponçon</li><li>Arrivo a Gap</li></ul></div>
+<div class="cr"><div class="info"><h3>INFO TECNICHE</h3><div><span>Data</span><b>02/06/2027</b></div><div><span>Distanza</span><b>229 km</b></div><div><span>Dislivello</span><b>~2.700 m</b></div><div><span>Quota max</span><b>1.850 m</b></div><div><span>Alloggio</span><b>da definire</b></div></div></div></div>
+<div class="map"><h3>MAPPA PERCORSO</h3><img src="assets/images/01_giorno.jpg" alt="Mappa giorno 1"></div><div class="pn">3/7</div></div>
+<div class="page" style="--c:#d1495b"><div class="dh" style="border-color:#d1495b"><h2>GIORNO 2 - Gap→Aubenas</h2><div>Il giorno più lungo | 308 km</div></div>
+<div class="cols"><div class="cl"><h3>DESCRIZIONE</h3><p>Il giorno più lungo: 308 km. Questo Tour è adatto soprattutto agli anziani: curve dolci, soste frequenti e il bagno sempre alla prossima.</p><h3>PERCORSO</h3><ul class="perc"><li>Partenza da Gap</li><li>Sisteron</li><li>Manosque</li><li>Vaison-la-Romaine</li><li>Pierrelatte</li><li>Arrivo ad Aubenas</li></ul></div>
+<div class="cr"><div class="info"><h3>INFO TECNICHE</h3><div><span>Data</span><b>03/06/2027</b></div><div><span>Distanza</span><b>308 km</b></div><div><span>Dislivello</span><b>~2.250 m</b></div><div><span>Quota max</span><b>1.000 m</b></div><div><span>Alloggio</span><b>da definire</b></div></div></div></div>
+<div class="map"><h3>MAPPA PERCORSO</h3><img src="assets/images/02_giorno.jpg" alt="Mappa giorno 2"></div><div class="pn">4/7</div></div>
+<div class="page" style="--c:#2a9d8f"><div class="dh" style="border-color:#2a9d8f"><h2>GIORNO 3 - Aubenas→Gap</h2><div>Si torna indietro | 288 km</div></div>
+<div class="cols"><div class="cl"><h3>DESCRIZIONE</h3><p>Si torna indietro, ma non per i motivi che pensate. Aubenas–Gap, 288 km: si chiama anello, non marcia indietro. Le stesse città, curve diverse e ginocchia più sagge.</p><h3>PERCORSO</h3><ul class="perc"><li>Partenza da Aubenas</li><li>Lac d'Issarlès</li><li>Privas</li><li>Montélimar</li><li>Nyons</li><li>Saint-Ferréol-Trente-Pas</li><li>Arrivo a Gap</li></ul></div>
+<div class="cr"><div class="info"><h3>INFO TECNICHE</h3><div><span>Data</span><b>04/06/2027</b></div><div><span>Distanza</span><b>288 km</b></div><div><span>Dislivello</span><b>~3.100 m</b></div><div><span>Quota max</span><b>1.400 m</b></div><div><span>Alloggio</span><b>da definire</b></div></div></div></div>
+<div class="map"><h3>MAPPA PERCORSO</h3><img src="assets/images/03_giorno.jpg" alt="Mappa giorno 3"></div><div class="pn">5/7</div></div>
+<div class="page" style="--c:#6a4c93"><div class="dh" style="border-color:#6a4c93"><h2>GIORNO 4 - Gap→Torino</h2><div>Il ritorno degli eroi | 266 km</div></div>
+<div class="cols"><div class="cl"><h3>DESCRIZIONE</h3><p>Il ritorno degli eroi. Gap–Torino, 266 km. A casa ci aspettano mogli, divani e il discorso «ma quanto avete speso?».</p><h3>PERCORSO</h3><ul class="perc"><li>Partenza da Gap</li><li>Lago di Serre-Ponçon</li><li>Le Lauzet-Ubaye</li><li>Faucon-de-Barcelonnette</li><li>Saint-Paul-sur-Ubaye</li><li>Vars</li><li>Arvieux</li><li>Briançon</li><li>Monginevro</li><li>Susa</li><li>Arrivo a Torino</li></ul></div>
+<div class="cr"><div class="info"><h3>INFO TECNICHE</h3><div><span>Data</span><b>05/06/2027</b></div><div><span>Distanza</span><b>266 km</b></div><div><span>Dislivello</span><b>~3.100 m</b></div><div><span>Quota max</span><b>2.110 m</b></div><div><span>Alloggio</span><b>da definire</b></div></div></div></div>
+<div class="map"><h3>MAPPA PERCORSO</h3><img src="assets/images/04_giorno.jpg" alt="Mappa giorno 4"></div><div class="pn">6/7</div></div>
+<div class="page fin"><div class="cards"><div class="card" style="background:#c1121f"><b>1.090</b><span>Km di libertà</span></div><div class="card" style="background:#1e6091"><b>4</b><span>Giorni di follia</span></div><div class="card" style="background:#6a4c93"><b>2</b><span>Paesi varcati</span></div><div class="card" style="background:#e07a00"><b>∞</b><span>Sorrisi guadagnati</span></div></div>
+<div class="map" style="--c:#3a0ca3"><img src="assets/images/TOUR_COMPLETO.jpg" alt="Mappa del giro completo"></div>
+<div class="q"><p>"NON CI RICORDEREMO DEI CHILOMETRI, MA DELLE LACRIME DI GIOIA DOPO OGNI TORNANTE E DELLE RISATE CON GLI AMICI."</p><p>"NON CONTANO I CHILOMETRI PERCORSI, MA LE CURVE AFFRONTATE IN PIEGA CON IL SORRISO DENTRO IL CASCO."</p><p>"SIAMO PIÙ DI UN GRUPPO, SIAMO FRATELLI DI VIAGGIO. SIAMO GLI GNURANT."</p></div>
+<div class="big">QUESTA NON È UNA VACANZA: È UNA TERAPIA</div><div class="tag">#GLIGNORANTILADOMENICA</div>
+<div class="motto">"Siamo Gnoranti che fanno i matti in curva...ma nel rispetto dei limiti e con la testa sul collo (vista l'età)"</div>
+<div class="cp">© Since 2007 Gli Gnoranti la Domenica - Tutti i diritti riservati (più o meno)</div><div class="pn">7/7</div></div>
+</body></html>
