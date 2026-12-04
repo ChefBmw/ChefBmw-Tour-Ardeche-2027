@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="assets/css/print.css" media="print">
     <style>.hero-section{height:auto !important;min-height:100vh;padding:2rem 0 3rem;box-sizing:border-box;}.hd1{background:linear-gradient(135deg,#1e6091,#168aad) !important;}.hd1 .day-badge{background:rgba(0,0,0,.35) !important;}.hd2{background:linear-gradient(135deg,#d1495b,#edae49) !important;}.hd2 .day-badge{background:rgba(0,0,0,.35) !important;}.hd3{background:linear-gradient(135deg,#2a9d8f,#8ab17d) !important;}.hd3 .day-badge{background:rgba(0,0,0,.35) !important;}.hd4{background:linear-gradient(135deg,#6a4c93,#9d6fd0) !important;}.hd4 .day-badge{background:rgba(0,0,0,.35) !important;}.hero-section{background:linear-gradient(rgba(0,0,0,.15),rgba(0,0,0,.45)),url("assets/images/ardeche-hero.jpg") center 70%/cover,linear-gradient(135deg,#0b132b 0%,#3a0ca3 55%,#7b2cbf 100%) !important;}.date-badge{background:#3a0ca3 !important;}</style>
 </head>
-<body>
+<body id="top">
     <div class="hero-section">
         <div class="hero-content">
             <div class="title-container">
@@ -68,7 +68,7 @@
             <p>Questo Tour è adatto soprattutto agli anziani: curve dolci, soste frequenti e pause pipì garantite. Per i giovani è sconsigliato: rischiano di arrivare prima e di dover aspettare. Chi ha più di 60 anni ha diritto al tavolo più vicino al bagno.</p>
         </div>
 
-        <div class="day-card epic-day">
+        <div class="day-card epic-day" id="giorno1">
             <div class="day-header hd1">
                 <div class="day-badge">G1</div>
                 <div class="day-title">GG1 TORINO → GAP</div>
@@ -111,7 +111,7 @@
             </div>
         </div>
 
-        <div class="day-card epic-day">
+        <div class="day-card epic-day" id="giorno2">
             <div class="day-header hd2">
                 <div class="day-badge">G2</div>
                 <div class="day-title">GG2 GAP → AUBENAS</div>
@@ -154,7 +154,7 @@
             </div>
         </div>
 
-        <div class="day-card epic-day">
+        <div class="day-card epic-day" id="giorno3">
             <div class="day-header hd3">
                 <div class="day-badge">G3</div>
                 <div class="day-title">GG3 AUBENAS → GAP</div>
@@ -197,7 +197,7 @@
             </div>
         </div>
 
-        <div class="day-card epic-day">
+        <div class="day-card epic-day" id="giorno4">
             <div class="day-header hd4">
                 <div class="day-badge">G4</div>
                 <div class="day-title">GG4 GAP → TORINO</div>
@@ -240,7 +240,7 @@
             </div>
         </div>
 
-        <div class="day-card epic-day">
+        <div class="day-card epic-day" id="completo">
             <div class="day-header king-header">
                 <div class="day-badge">🏆</div>
                 <div class="day-title">TOUR COMPLETO - I 4 GIORNI</div>
@@ -260,7 +260,7 @@
             </div>
         </div>
 
-        <div class="day-card epic-day">
+        <div class="day-card epic-day" id="rsa">
             <div class="day-header king-header">
                 <div class="day-badge">🏥</div>
                 <div class="day-title">PERMESSO DI USCITA DALLA R.S.A.</div>
@@ -276,7 +276,7 @@
             </div>
         </div>
 
-        <div class="day-card epic-day">
+        <div class="day-card epic-day" id="checklist">
             <div class="day-header king-header">
                 <div class="day-badge">📋</div>
                 <div class="day-title">CHECKLIST E STAMPA</div>
@@ -295,5 +295,6 @@
             <p style="font-size: 0.9rem; color: #ccc;">© Gli Gnoranti la Domenica</p>
         </footer>
     </div>
+    <script src="js/menu-mobile.js"></script>
 </body>
 </html>
