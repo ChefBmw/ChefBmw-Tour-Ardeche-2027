@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tour Ardèche 2027 - Stampa</title>
+<style>
+@page{size:A4;margin:14mm}
+*{box-sizing:border-box}
+body{font-family:Arial,sans-serif;margin:0;color:#111;background:#fff}
+.bar{background:#3a0ca3;color:#fff;padding:14px;text-align:center}
+.bar button{background:#ffd700;border:0;padding:10px 22px;font-weight:bold;font-size:16px;border-radius:6px;cursor:pointer;margin-left:12px}
+.bar a{color:#ffd700;margin-left:16px}
+.page{max-width:190mm;margin:20px auto;padding:0 10px;page-break-after:always}
+.page:last-child{page-break-after:auto}
+.cover{text-align:center;padding-top:30mm}
+.cover img{width:70mm;height:auto}
+.cover h1{font-size:40px;margin:16px 0 4px;color:#3a0ca3}
+.cover .s{font-size:18px;color:#444;margin:4px 0}
+h2{margin:0 0 4px;font-size:28px}
+.sub{font-size:15px;color:#444;margin-bottom:14px}
+.map{display:block;width:100%;border:2px solid #999;border-radius:6px}
+.via{margin-top:14px;font-size:14px;line-height:1.5}
+.f{margin-top:18px;font-size:11px;color:#777}
+@media print{.bar{display:none}.page{margin:0 auto;padding:0}}
+</style>
+</head>
+<body>
+<div class="bar">Anteprima di stampa<button onclick="window.print()">Stampa PDF</button><a href="tour.html">← Torna al tour</a></div>
+<div class="page cover">
+<img src="assets/images/logo.jpg" alt="Team Glignoranti - Since 2007">
+<h1>TOUR ARDÈCHE 2027</h1>
+<div class="s">#GLIGNORANTILADOMENICA</div>
+<div class="s">Dal 02/06/2027 al 05/06/2027</div>
+<div class="s">4 giorni · circa 1.090 km</div>
+<div class="s">Torino – Gap – Aubenas – Gap – Torino</div>
+</div>
+<div class="page">
+<h2 style="color:#1e6091">GG1 TORINO → GAP</h2>
+<div class="sub">229 km · 02/06/2027</div>
+<img class="map" style="border-color:#1e6091" src="assets/images/01_giorno.jpg" alt="Mappa GG1 TORINO → GAP">
+<div class="via"><b>Percorso:</b> Torino → Susa → Monginevro → Briançon → Mont-Dauphin → Embrun → lago di Serre-Ponçon → Gap</div>
+<div class="via"><b>Alloggio:</b> da definire</div>
+<div class="f">Tour Ardèche 2027 · Gli Gnoranti la Domenica</div>
+</div>
+<div class="page">
+<h2 style="color:#d1495b">GG2 GAP → AUBENAS</h2>
+<div class="sub">308 km · 03/06/2027</div>
+<img class="map" style="border-color:#d1495b" src="assets/images/02_giorno.jpg" alt="Mappa GG2 GAP → AUBENAS">
+<div class="via"><b>Percorso:</b> Gap → Sisteron → Manosque → Vaison-la-Romaine → Pierrelatte → Aubenas</div>
+<div class="via"><b>Alloggio:</b> da definire</div>
+<div class="f">Tour Ardèche 2027 · Gli Gnoranti la Domenica</div>
+</div>
+<div class="page">
+<h2 style="color:#2a9d8f">GG3 AUBENAS → GAP</h2>
+<div class="sub">288 km · 04/06/2027</div>
+<img class="map" style="border-color:#2a9d8f" src="assets/images/03_giorno.jpg" alt="Mappa GG3 AUBENAS → GAP">
+<div class="via"><b>Percorso:</b> Aubenas → Lac d'Issarlès → Privas → Montélimar → Nyons → Saint-Ferréol-Trente-Pas → Gap</div>
+<div class="via"><b>Alloggio:</b> da definire</div>
+<div class="f">Tour Ardèche 2027 · Gli Gnoranti la Domenica</div>
+</div>
+<div class="page">
+<h2 style="color:#6a4c93">GG4 GAP → TORINO</h2>
+<div class="sub">266 km · 05/06/2027</div>
+<img class="map" style="border-color:#6a4c93" src="assets/images/04_giorno.jpg" alt="Mappa GG4 GAP → TORINO">
+<div class="via"><b>Percorso:</b> Gap → lago di Serre-Ponçon → Le Lauzet-Ubaye → Faucon-de-Barcelonnette → Saint-Paul-sur-Ubaye → Vars → Arvieux → Briançon → Monginevro → Susa → Torino</div>
+<div class="via"><b>Alloggio:</b> da definire</div>
+<div class="f">Tour Ardèche 2027 · Gli Gnoranti la Domenica</div>
+</div>
+<div class="page">
+<h2 style="color:#3a0ca3">GIRO COMPLETO</h2>
+<div class="sub">4 giorni · circa 1.090 km · 02/06/2027 – 05/06/2027</div>
+<img class="map" style="border-color:#3a0ca3" src="assets/images/TOUR_COMPLETO.jpg" alt="Mappa del giro completo">
+<div class="via"><b>Giri:</b> Torino → Gap → Aubenas → Gap → Torino</div>
+<div class="f">Tour Ardèche 2027 · Gli Gnoranti la Domenica</div>
+</div>
+</body>
+</html>
